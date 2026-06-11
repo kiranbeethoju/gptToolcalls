@@ -1,0 +1,9 @@
+# Extra packages installed INSIDE the code-execution sandbox container/image only.
+# Do NOT install these on the host API server unless you run code without Docker.
+numpy>=2.1.0
+pandas>=2.2.3
+matplotlib>=3.9.2
+requests>=2.32.0
+scipy>=1.14.0
+openpyxl>=3.1.5
+python-docx>=1.1.2
